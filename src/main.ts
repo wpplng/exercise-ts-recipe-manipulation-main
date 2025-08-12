@@ -1,5 +1,6 @@
 import { correctHTML } from './correct';
 import { wrongHTML } from './wrong';
+import { part1 } from './part1';
 
 addStylesheet('./src/correct.css', 'correct');
 
@@ -55,3 +56,5 @@ function removeStylesheet(id: string) {
     document.head.removeChild(existing);
   }
 }
+
+part1();
